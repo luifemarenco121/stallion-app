@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" id="vp" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://ovyzznnbljkybzlmzynb.supabase.co wss://ovyzznnbljkybzlmzynb.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
@@ -207,7 +207,7 @@ tfoot td{font-weight:600;background:#fafafa;border-top:2px solid var(--linea-fue
 .aging .ag .n{font-size:11px;color:var(--tenue)}
 .aging .ag.a.con{background:var(--ambar-claro);border-color:#f3d9b5} .aging .ag.a.con .v{color:var(--ambar)}
 .aging .ag.r.con{background:var(--rojo-claro);border-color:#f5c2c7} .aging .ag.r.con .v{color:var(--rojo)}
-@media (max-width:640px){ .aging{grid-template-columns:repeat(2,minmax(0,1fr))} }
+html.tel .aging{grid-template-columns:repeat(2,minmax(0,1fr))}
 .cred{font-weight:400;color:var(--suave);font-size:12px;white-space:nowrap}
 .rel{font-size:12px;color:var(--suave);white-space:nowrap}
 .rel.hoy{color:var(--ambar);font-weight:600}
@@ -226,7 +226,8 @@ tr.grupo-dia td span{font-weight:400;color:var(--suave);margin-left:6px}
 tr.grupo-dia.ok td{background:var(--verde-claro);color:var(--verde)}
 tr.grupo-dia.mal td{background:var(--rojo-claro);color:var(--rojo)}
 #pPendH{flex-wrap:wrap}
-@media (max-width:640px){ table.cobros2 th:nth-child(2),table.cobros2 td:nth-child(2){display:none} table.cobros2 td{padding:9px 7px} }
+html.tel table.cobros2 th:nth-child(2),html.tel table.cobros2 td:nth-child(2){display:none}
+html.tel table.cobros2 td{padding:9px 7px}
 tr.es-prestamo td{background:var(--azul-claro)}
 .filtros{display:flex;gap:8px;flex-wrap:wrap;padding:12px 15px;border-bottom:1px solid var(--linea)}
 .filtros select,.filtros input{padding:7px 9px;border:1px solid var(--linea-fuerte);border-radius:4px;background:#fff;max-width:100%}
@@ -273,26 +274,28 @@ tr.es-prestamo td{background:var(--azul-claro)}
 .volver{background:none;border:0;color:var(--azul);cursor:pointer;padding:0;font-size:13px;margin-bottom:8px}
 .volver:hover{text-decoration:underline}
 
-@media (max-width:860px){
-  .app{flex-direction:column}
-  .rail{width:auto;flex:none;height:auto;position:static;padding:12px 0 0;display:block}
-  .marca{padding:0 14px 10px;margin-bottom:0}
-  .rail nav{flex-direction:row;overflow-x:auto;padding:0 8px}
-  .rail a{border-left:0;border-bottom:3px solid transparent;padding:10px 12px;white-space:nowrap}
-  .rail a.on{border-left:0;border-bottom-color:var(--marca)}
-  .railpie{display:none}
-  .lienzo{padding:16px 13px 80px}
-  .r4,.r3,.r2{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .barra h2{font-size:21px}
-  .par{grid-template-columns:1fr}
-}
-@media (max-width:640px){ .cifra .v{font-size:21px} .barra h2{font-size:20px} .nota{bottom:74px;left:13px;right:13px} .pendiente{left:13px;right:13px;justify-content:space-between} }
-@media (max-width:640px){
-  .rejilla.r2{grid-template-columns:1fr}
-  table.cobros th:nth-child(4),table.cobros td:nth-child(4),table.cobros th:nth-child(7),table.cobros td:nth-child(7){display:none}
-  table.cobros td{padding:9px 7px} table.cobros .nombre{font-size:12.5px}
-  .proy{gap:3px} .proy .tot{font-size:0;height:12px} .proy .mes{font-size:9.5px}
-}
+html.tel .app{flex-direction:column}
+html.tel .rail{width:auto;flex:none;height:auto;position:static;padding:12px 0 0;display:block}
+html.tel .marca{padding:0 14px 10px;margin-bottom:0}
+html.tel .rail nav{flex-direction:row;overflow-x:auto;padding:0 8px}
+html.tel .rail a{border-left:0;border-bottom:3px solid transparent;padding:10px 12px;white-space:nowrap}
+html.tel .rail a.on{border-left:0;border-bottom-color:var(--marca)}
+html.tel .railpie{display:none}
+html.tel .lienzo{padding:16px 13px 80px}
+html.tel .r4,html.tel .r3,html.tel .r2{grid-template-columns:repeat(2,minmax(0,1fr))}
+html.tel .barra h2{font-size:21px}
+html.tel .par{grid-template-columns:1fr}
+html.tel .cifra .v{font-size:21px}
+html.tel .barra h2{font-size:20px}
+html.tel .nota{bottom:74px;left:13px;right:13px}
+html.tel .pendiente{left:13px;right:13px;justify-content:space-between}
+html.tel .rejilla.r2{grid-template-columns:1fr}
+html.tel table.cobros th:nth-child(4),html.tel table.cobros td:nth-child(4),html.tel table.cobros th:nth-child(7),html.tel table.cobros td:nth-child(7){display:none}
+html.tel table.cobros td{padding:9px 7px}
+html.tel table.cobros .nombre{font-size:12.5px}
+html.tel .proy{gap:3px}
+html.tel .proy .tot{font-size:0;height:12px}
+html.tel .proy .mes{font-size:9.5px}
 @media (max-width:359px){ .r4,.r3,.r2{grid-template-columns:1fr} }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
@@ -318,7 +321,79 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.04em}
 .btn{border-radius:6px}
 .btn.pri{background:var(--negro);border-color:var(--negro)}
 .tarjeta,.cifra,.paso{border-radius:8px}
-@media (max-width:860px){ .rail::before{margin:-12px 0 10px} }
+html.tel .rail::before{margin:-12px 0 10px}
+
+/* ---- vista de teléfono (html.tel), elegida a mano o automática ---- */
+#barraTel,#masTel{display:none}
+html.tel .rail{position:sticky;top:0;z-index:30}
+html.tel .rail nav,html.tel .salir,html.tel #srvAccion:empty{display:none}
+html.tel .marca{padding:0 14px 10px}
+html.tel .lienzo{padding:14px 12px calc(92px + env(safe-area-inset-bottom))}
+html.tel .barra{flex-direction:column;align-items:stretch;gap:10px}
+html.tel .barra .acciones{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+html.tel .btn{min-height:44px;padding:10px 14px;justify-content:center}
+html.tel .btn.chico{min-height:36px;padding:6px 10px}
+html.tel input,html.tel select,html.tel textarea{font-size:16px}
+html.tel .campo input,html.tel .campo select{padding:10px 11px}
+html.tel .telon{align-items:flex-end;padding:0}
+html.tel .modal{max-width:none;border-radius:16px 16px 0 0;max-height:92vh;overflow:auto}
+html.tel .modal .pie{position:sticky;bottom:0;flex-wrap:wrap;padding-bottom:calc(13px + env(safe-area-inset-bottom))}
+html.tel .modal .pie .btn{flex:1 1 140px}
+html.tel .nota{bottom:calc(84px + env(safe-area-inset-bottom))}
+html.tel .pendiente{bottom:calc(84px + env(safe-area-inset-bottom))}
+html.tel .pestanas{flex-wrap:nowrap;overflow-x:auto}
+html.tel .pestanas button{white-space:nowrap;padding:10px 14px}
+html.tel #barraTel{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--negro);border-top:1px solid #26262b;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+#barraTel button{flex:1;min-width:0;background:none;border:0;color:#a1a1aa;font:600 11px var(--sans);display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0 4px;min-height:52px;position:relative;cursor:pointer}
+#barraTel svg,#masTel svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#barraTel button.on{color:#fff}
+#barraTel button.on::before{content:"";position:absolute;top:-6px;left:30%;right:30%;height:3px;background:var(--marca);border-radius:0 0 3px 3px}
+html.tel #masTel.on{display:block;position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.55)}
+#masTel .hoja{position:absolute;left:0;right:0;bottom:0;background:var(--hoja);border-radius:16px 16px 0 0;padding:8px 0 calc(14px + env(safe-area-inset-bottom));border-top:4px solid var(--marca)}
+#masTel .hoja>button{display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;padding:14px 20px;font:500 16px var(--sans);color:var(--tinta);text-align:left;cursor:pointer}
+#masTel .hoja>button:active{background:var(--azul-claro)}
+#masTel .pieMas{border-top:1px solid var(--linea);margin-top:6px;padding:12px 20px 0}
+#masTel .pieMas .et{font-size:12px;color:var(--suave);margin-bottom:6px}
+html.forzado body{background:#1a1a1d}
+html.forzado .app{max-width:480px;margin:0 auto;background:var(--papel);min-height:100vh}
+html.forzado #barraTel,html.forzado #masTel .hoja{max-width:480px;margin:0 auto}
+html.forzado #barraTel{left:50%;right:auto;width:100%;transform:translateX(-50%)}
+/* selector de vista */
+.vistasel{display:inline-flex;border:1px solid var(--linea-fuerte);border-radius:8px;overflow:hidden;background:var(--hoja)}
+.vistasel button{background:none;border:0;padding:8px 14px;font:500 13px var(--sans);color:var(--suave);cursor:pointer;border-right:1px solid var(--linea-fuerte)}
+.vistasel button:last-child{border-right:0}
+.vistasel button.on{background:var(--negro);color:#fff}
+.railpie .vistasel{margin-top:10px;border-color:#2c2c31;background:transparent}
+.railpie .vistasel button{color:#a1a1aa;border-color:#2c2c31;padding:6px 9px;font-size:11.5px}
+.railpie .vistasel button.on{background:var(--marca);color:#fff}
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:14px;align-items:start}
+html.tel .calc{grid-template-columns:1fr}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chips button{border:1px solid var(--linea-fuerte);background:var(--hoja);border-radius:999px;padding:5px 12px;font:500 13px var(--sans);cursor:pointer;color:var(--tinta)}
+.chips button.on{background:var(--negro);border-color:var(--negro);color:#fff}
+.resCalc{border-top:4px solid var(--marca)}
+.resCalc .grande{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums}
+.resCalc .sub2{color:var(--suave);margin-top:4px}
+.datosCalc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin:16px 0}
+.datosCalc .et{font-size:12px;color:var(--suave)}
+.datosCalc .v{font-size:17px;font-weight:650;font-variant-numeric:tabular-nums}
+.calcNota{font-size:12px;color:var(--tenue);margin-top:10px}
+.recordar{display:flex;align-items:center;gap:8px;margin:2px 0 14px;font-size:13.5px;color:var(--suave);cursor:pointer}
+.recordar input{width:18px;height:18px;margin:0;accent-color:var(--marca)}
+.calc>*{min-width:0}
+#k_mini{display:none}
+html.tel #v-calculadora.on #k_mini.con{display:flex;position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:44;background:var(--negro);color:#fff;border-radius:12px;padding:10px 14px;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 24px rgba(0,0,0,.35);border-left:4px solid var(--marca)}
+#k_mini b{font-size:20px;font-variant-numeric:tabular-nums}
+#k_mini span{font-size:12px;color:#c4c4cc}
+#k_mini button{background:#fff;color:var(--negro);border:0;border-radius:8px;padding:8px 12px;font:600 13px var(--sans)}
+html.tel #v-calculadora{padding-bottom:70px}
+.campo select{max-width:100%;text-overflow:ellipsis}
+html.tel body{overflow-x:hidden}
+html.tel .lienzo{min-width:0}
+html.tel #v-dashboard .barra .acciones .btn:last-child{grid-column:1/-1}
+.railpie .vistasel{display:flex;width:100%}
+.railpie .vistasel button{flex:1;padding:6px 4px}
 </style>
 </head>
 <body>
@@ -329,6 +404,7 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.04em}
     <div id="loginError" hidden></div>
     <div class="campo"><label for="lCorreo">Correo</label><input id="lCorreo" type="email" autocomplete="username" required></div>
     <div class="campo"><label for="lClave">Contraseña</label><input id="lClave" type="password" autocomplete="current-password" required></div>
+    <label class="recordar"><input type="checkbox" id="lRecordar" checked> Mantener la sesión abierta en este dispositivo</label>
     <button class="btn pri" id="lBoton" type="submit">Entrar</button>
   </form>
 </div>
@@ -343,16 +419,18 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.04em}
     </div>
     <nav id="menu">
       <a data-v="dashboard" data-g="dashboard" class="on">Panel <span class="pin" id="pinPanel" hidden></span></a>
+      <a data-v="calculadora" data-g="calculadora">Calculadora</a>
       <a data-v="banco" data-g="banco">Conciliar banco</a>
       <a data-v="prestamos" data-g="cartera">Cartera <span class="pin" id="pinSim" hidden></span></a>
       <a data-v="pagos" data-g="movimientos">Movimientos</a>
       <a data-v="gastos" data-g="gastos">Gastos <span class="pin" id="pinGastos" hidden></span></a>
       <a data-v="reintClasificar" data-g="reintegros">Reintegros <span class="pin" id="pinReint" hidden></span></a>
       <a data-v="analisis" data-g="analisis">Análisis</a>
-      <a data-v="datos" data-g="datos">Archivo y ajustes</a>
+      <a data-v="datos" data-g="datos">Respaldo y ajustes</a>
     </nav>
     <div class="railpie">
       <b id="railFecha"></b>
+      <div class="vistasel" data-vistasel></div>
       <button class="enlace" onclick="abrirAjustes()" id="railMora"></button>
       Tus datos viven en tu base de Supabase, cerrada a tu usuario: sin tu sesión no se ve nada. Cada cambio se guarda solo.
     </div>
@@ -368,6 +446,7 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.04em}
         <div class="acciones">
           <button class="btn pri" onclick="abrirPago()">Registrar pago</button>
           <button class="btn" onclick="abrirPrestamo()">Nuevo crédito</button>
+          <button class="btn" onclick="ir('calculadora')">Calcular un préstamo</button>
         </div>
       </div>
       <div id="dashAvisos"></div>
@@ -384,6 +463,42 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.04em}
       <div class="tarjeta" id="pAgingCaja">
         <h3>Antigüedad de lo atrasado <span class="sub">cuánto dinero hay en cada tramo de atraso</span></h3>
         <div class="cuerpo"><div class="aging" id="pAging"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ CALCULADORA ============ -->
+    <section class="vista" id="v-calculadora">
+      <div class="barra">
+        <div><h2>Calculadora de préstamo</h2><p>Para responder en el momento a cuánto le dejarías un préstamo. No guarda nada.</p></div>
+        <div class="acciones"><button class="btn" onclick="calcLimpiar()">Limpiar</button></div>
+      </div>
+      <div id="k_mini"></div>
+      <div class="calc">
+        <div class="tarjeta"><div class="cuerpo">
+          <div class="campo"><label for="k_cap">Cuánto le prestarías</label><input id="k_cap" type="number" inputmode="decimal" step="0.01" min="0" placeholder="1,000.00" oninput="calcPintar()"></div>
+          <div class="campo"><label for="k_n">Número de cuotas mensuales</label><input id="k_n" type="number" inputmode="numeric" min="1" max="120" value="12" oninput="calcPintar()">
+            <div class="chips" id="k_chips"></div></div>
+          <div class="campo"><label for="k_tipo">Cómo se cobra el interés</label><select id="k_tipo" onchange="calcPintar()">
+            <option value="plano">Plano: cuota fija, adelantar no rebaja intereses</option>
+            <option value="saldo">Sobre saldo (como Stallion): lo adelantado abona a capital</option></select></div>
+          <div class="par">
+            <div class="campo"><label for="k_plano">Interés plano total (%)</label><input id="k_plano" type="number" inputmode="decimal" step="0.01" placeholder="20" oninput="calcDesde('plano')"></div>
+            <div class="campo"><label for="k_anual">Interés anual (%)</label><input id="k_anual" type="number" inputmode="decimal" step="0.01" placeholder="35.07" oninput="calcDesde('anual')"></div>
+          </div>
+          <div class="campo"><label for="k_cuota">O la cuota que quieres cobrar</label><input id="k_cuota" type="number" inputmode="decimal" step="0.01" placeholder="100.00" oninput="calcDesde('cuota')">
+            <div class="ayuda">Llena una de las tres: plano, anual o cuota. Las otras dos se calculan.</div></div>
+          <div class="par">
+            <div class="campo"><label for="k_ini">Entregarías el dinero el</label><input id="k_ini" type="date" oninput="calcPintar()"></div>
+            <div class="campo"><label for="k_pp">Primera cuota</label><input id="k_pp" type="date" oninput="calcPintar()"></div>
+          </div>
+        </div></div>
+        <div>
+          <div class="tarjeta resCalc"><div class="cuerpo" id="k_res"></div></div>
+          <div class="tarjeta" style="margin-top:14px" id="k_planCaja" hidden>
+            <h3>Plan de pagos <span class="sub" id="k_planSub"></span></h3>
+            <div class="tabla-env"><table><thead><tr><th class="c">Cuota</th><th>Vence</th><th class="d">Monto</th><th class="d">Capital</th><th class="d">Interés</th><th class="d">Saldo</th></tr></thead><tbody id="k_plan"></tbody><tfoot id="k_planPie"></tfoot></table></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -808,77 +923,51 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.04em}
     <!-- ============ DATOS ============ -->
     <section class="vista" id="v-datos">
       <div class="barra">
-        <div><h2>Archivo y ajustes</h2><p>La base vive en Supabase, cerrada a tu usuario, y se guarda sola. El Excel y el respaldo .json quedan como copia, como reporte y para migrar: al subirlos, reemplazan la base.</p></div>
+        <div><h2>Respaldo y ajustes</h2><p>Tu base vive en Supabase y se guarda sola con cada cambio. Aquí bajas una copia cuando quieras, ajustas la mora y eliges cómo se ve la app.</p></div>
         <div class="acciones"><button class="btn" onclick="abrirAjustes()">Ajustes de mora y cobro</button></div>
       </div>
-
-      <div class="pasos">
-        <div class="paso">
-          <div class="paso-n">1</div>
-          <div class="paso-txt">
-            <h4>Descarga tu Excel</h4>
-            <p>Trae tus préstamos, tus pagos y un resumen calculado. Es el archivo que vas a volver a subir la próxima vez.</p>
+      <div id="cargaInicial"></div>
+      <div class="rejilla r2">
+        <div class="tarjeta">
+          <h3>Bajar una copia</h3>
+          <div class="cuerpo">
+            <p style="margin-top:0;color:var(--suave)">El Excel trae préstamos, clientes, pagos, gastos y un resumen calculado, para verlo o mandarlo. El respaldo .json es la copia exacta de tu base: guárdalo de vez en cuando por si algún día hay que restaurarla.</p>
             <div class="acciones">
-              <button class="btn pri" onclick="descargarExcel()">Descargar mi Excel</button>
-              <button class="btn" onclick="descargarPlantilla()">Descargar plantilla en blanco</button>
-              <button class="btn" onclick="descargarRespaldo()">Descargar respaldo completo (.json)</button>
+              <button class="btn pri" onclick="descargarExcel()">Descargar Excel</button>
+              <button class="btn" onclick="descargarRespaldo()">Descargar respaldo (.json)</button>
             </div>
             <p class="ayuda" id="estadoGuardado"></p>
           </div>
         </div>
-        <div class="paso">
-          <div class="paso-n">2</div>
-          <div class="paso-txt">
-            <h4>Anota los pagos</h4>
-            <p>Puedes hacerlo aquí con el botón <b>Registrar pago</b>, o en el Excel agregando una fila en la hoja <b>Pagos</b> con el nombre, la fecha y el monto. Lo que te quede más cómodo.</p>
-          </div>
-        </div>
-        <div class="paso">
-          <div class="paso-n">3</div>
-          <div class="paso-txt">
-            <h4>Sube el Excel actualizado</h4>
-            <p>Te muestro qué encontré antes de reemplazar nada. Si una fila tiene un problema, te digo cuál y por qué.</p>
-            <div class="soltar" id="soltar" onclick="document.getElementById('archivo').click()">
-              <b>Arrastra aquí tu archivo</b>
-              <span>o haz clic para buscarlo · Excel .xlsx o respaldo prestamos_db.json</span>
-            </div>
-            <input type="file" id="archivo" accept=".xlsx,.json,application/json" style="display:none" onchange="subirExcel(this)">
+        <div class="tarjeta">
+          <h3>Cómo se ve la app</h3>
+          <div class="cuerpo">
+            <p style="margin-top:0;color:var(--suave)"><b>Automática</b> elige sola según el tamaño de la pantalla. <b>Teléfono</b> usa la barra de abajo y botones grandes. <b>Computadora</b> deja el menú a la izquierda, también en el teléfono. Se recuerda en cada aparato por separado.</p>
+            <div class="vistasel" data-vistasel></div>
           </div>
         </div>
       </div>
-
-      <div class="rejilla r2" style="margin-top:14px">
-        <div class="tarjeta">
-          <h3>Qué trae el archivo</h3>
-          <div class="cuerpo" style="padding-top:10px">
-            <ul class="lista">
-              <li><b>Instrucciones</b> — cómo llenarlo, por si lo abres dentro de unos meses.</li>
-              <li><b>Préstamos</b> — una fila por préstamo.</li>
-              <li><b>Clientes</b> — una fila por persona.</li>
-              <li><b>Pagos</b> — una fila por cada pago recibido, con la mora aparte.</li>
-              <li><b>Ajustes</b> — cómo se calcula la mora.</li>
-              <li><b>Gestiones</b> y <b>Prorrogas</b> — llamadas, promesas de pago y fechas que cambiaste.</li>
-              <li><b>Banco_ignorados</b> — abonos del banco que marcaste como que no son de préstamos.</li>
-              <li><b>Bolsa</b> — el estado de cuenta de tu bolsa: llamamientos de capital, préstamos y cobros. Solo para verlo.</li>
-              <li><b>Resumen</b> — saldos y rentabilidad ya calculados. Solo para verlo: al subir el archivo se ignora.</li>
-            </ul>
+      <input type="file" id="archivo" accept=".json,application/json" style="display:none" onchange="subirExcel(this)">
+      <div class="tarjeta" style="margin-top:14px">
+        <h3>Mi cuenta <span class="sub" id="cuentaCorreo"></span></h3>
+        <form class="cuerpo" onsubmit="cambiarClave(event)" autocomplete="on">
+          <p style="margin-top:0;color:var(--suave)">Cambia tu contraseña cuando quieras. Usa al menos 12 caracteres y que no la uses en otro lado.</p>
+          <input type="email" autocomplete="username" id="cUsuario" hidden>
+          <div class="par">
+            <div class="campo"><label for="cClave1">Contraseña nueva</label><input id="cClave1" type="password" autocomplete="new-password" minlength="12" required></div>
+            <div class="campo"><label for="cClave2">Repítela</label><input id="cClave2" type="password" autocomplete="new-password" minlength="12" required></div>
           </div>
-        </div>
-        <div class="tarjeta">
-          <h3>Empezar de cero</h3>
-          <div class="cuerpo">
-            <p style="margin-top:0;color:var(--suave)">Borra todo, también en tu base, para empezar en blanco. Lo que no hayas descargado en Excel se pierde.</p>
-            <div class="acciones">
-              <button class="btn peli" onclick="vaciarTodo()">Borrar todo</button>
-            </div>
-          </div>
-        </div>
+          <div id="cMsg" class="aviso" hidden></div>
+          <button class="btn pri" id="cBoton" type="submit">Cambiar contraseña</button>
+        </form>
       </div>
     </section>
 
   </main>
 </div>
 
+<nav id="barraTel" aria-label="Secciones"><button data-b="dashboard" onclick="ir('dashboard')"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Panel</button><button data-b="calculadora" onclick="ir('calculadora')"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>Calcular</button><button data-b="cartera" onclick="ir('prestamos')"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.4 3.4 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg>Cartera</button><button data-b="movimientos" onclick="ir('pagos')"><svg viewBox="0 0 24 24"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg>Pagos</button><button data-b="mas" onclick="abrirMas()"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>Más</button></nav>
+<div id="masTel" onclick="if(event.target===this)cerrarMas()"><div class="hoja"><button onclick="cerrarMas();ir('banco')"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>Conciliar banco</button><button onclick="cerrarMas();ir('gastos')"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>Gastos</button><button onclick="cerrarMas();ir('reintClasificar')"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg>Reintegros</button><button onclick="cerrarMas();ir('analisis')"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Análisis</button><button onclick="cerrarMas();ir('datos')"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 17v3h16v-3"/></svg>Respaldo y ajustes</button><button onclick="cerrarMas();salir()"><svg viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h11"/></svg>Cerrar sesión</button><div class="pieMas"><div class="et">Ver como · <span data-correo></span></div><div class="vistasel" data-vistasel></div></div></div></div>
 <div class="nota" id="nota"></div>
 
 <!-- ===== modal ===== -->
@@ -2188,7 +2277,7 @@ function eqEstado(e){
 }
 
 /* =================== NAVEGACION =================== */
-var GRUPOS={dashboard:['dashboard'], banco:['banco'], cartera:['prestamos','clientes','simulaciones','detalle','cliente'],
+var GRUPOS={dashboard:['dashboard'], calculadora:['calculadora'], banco:['banco'], cartera:['prestamos','clientes','simulaciones','detalle','cliente'],
   movimientos:['pagos','bolsa','agenda'], gastos:['gastos','bancoCargos','gastosCat','gastosConfig'], reintegros:['reintClasificar','reintegros','reintCruce'], analisis:['analisis','rentabilidad'], datos:['datos']};
 var PESTANAS={cartera:[['prestamos','Créditos'],['clientes','Clientes'],['simulaciones','Simulaciones']],
   movimientos:[['pagos','Pagos recibidos'],['bolsa','Mi bolsa'],['agenda','Agenda por mes']],
@@ -2211,6 +2300,7 @@ function ir(v){
   document.querySelectorAll('.vista').forEach(function(s){ s.classList.toggle('on', s.id==='v-'+v); });
   var g=grupoDe(v);
   document.querySelectorAll('#menu a').forEach(function(a){ a.classList.toggle('on', a.dataset.g===g); });
+  marcarBarra(g);
   window.scrollTo(0,0);
   pintar();
 }
@@ -2234,6 +2324,7 @@ function pintar(){
   if(vista==='dashboard') pintarDashboard(t);
   if(vista==='analisis') pintarAnalisis(t);
   if(vista==='bolsa') pintarBolsa();
+  if(vista==='calculadora') calcPintar();
   var nsim=simulaciones().length;
   $('pinSim').hidden = !nsim; $('pinSim').textContent = nsim; $('pinSim').title = nsim+' simulación(es) sin firmar';
   document.querySelectorAll('[data-sim]').forEach(function(e){ e.textContent = nsim?'('+nsim+')':''; });
@@ -3669,7 +3760,15 @@ function confirmarVaciar(){
      se detiene para no pisar nada. */
 var SB_URL = 'https://ovyzznnbljkybzlmzynb.supabase.co';
 var SB_KEY = 'sb_publishable_3bpqgyfaO_RRsP32mPDAJA_kUx7fiFw';   /* llave publicable: no da acceso a datos sin sesión */
-var sb = window.supabase.createClient(SB_URL, SB_KEY, { auth:{ persistSession:true, autoRefreshToken:true, detectSessionInUrl:false } });
+/* La sesión (no la contraseña) se queda en este aparato si marcaste "Mantener la sesión abierta";
+   si no, dura hasta que cierres el navegador. La contraseña la guarda, si quieres, el llavero del teléfono o del navegador. */
+function recordarSesion(){ try{ return localStorage.getItem('pp_recordar')!=='0'; }catch(e){ return true; } }
+var ALMACEN = {
+  getItem:function(k){ try{ var v=localStorage.getItem(k); return v!=null ? v : sessionStorage.getItem(k); }catch(e){ return null; } },
+  setItem:function(k,v){ try{ if(recordarSesion()){ localStorage.setItem(k,v); sessionStorage.removeItem(k); } else { sessionStorage.setItem(k,v); localStorage.removeItem(k); } }catch(e){} },
+  removeItem:function(k){ try{ localStorage.removeItem(k); sessionStorage.removeItem(k); }catch(e){} }
+};
+var sb = window.supabase.createClient(SB_URL, SB_KEY, { auth:{ persistSession:true, autoRefreshToken:true, detectSessionInUrl:false, storage:ALMACEN } });
 var COLS=['ajustes','clientes','prestamos','pagos','gestiones','prorrogas','ignorados','gastos','categoriasGasto',
   'cuentas','cargosBanco','reglasGasto','reglasBaseAplicadas','cargosAReintegro','cargosNoReintegro','abonosBanco'];
 var SRV = { estado:'iniciando', bloqueado:true, rev:null, guardando:false, otra:false, ultimo:null, error:'',
@@ -3690,7 +3789,7 @@ function srvPintar(){
       txt = SRV.ultimo ? 'Guardado · '+srvHora(SRV.ultimo) : 'Base al día';
       break;
     case 'nuevo':
-      cls='ok'; txt='Base vacía · súbela en Archivo y ajustes'; break;
+      cls='ok'; txt='Base vacía · falta la carga inicial'; break;
     case 'sin-conexion':
       cls='mal'; txt='Sin conexión';
       btn='<button class="srvbtn" onclick="srvConectar()">Reintentar</button>';
@@ -3714,8 +3813,14 @@ function srvPintar(){
   caja.className = 'srv' + (cls ? ' '+cls : '');
   caja.lastChild.textContent = txt;
   acc.innerHTML = btn;
-  av.innerHTML = rojo ? '<div class="aviso rojo"><span>'+rojo+'</span></div>' : '';
+  var vacia = SRV.estado==='nuevo' && !D.prestamos.length;
+  var carga = vacia ? '<div class="aviso azul" style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap">'+
+    '<span><b>Tu base está vacía.</b> Carga tu archivo prestamos_db.json una sola vez; después esta opción desaparece.</span>'+
+    '<button class="btn chico pri" onclick="$(\'archivo\').click()">Cargar prestamos_db.json</button></div>' : '';
+  av.innerHTML = rojo ? '<div class="aviso rojo"><span>'+rojo+'</span></div>' : carga;
+  document.querySelectorAll('[data-correo]').forEach(function(e){ e.textContent = SRV.correo; });
   var u=$('usuarioSrv'); if(u) u.textContent = SRV.correo;
+  var cc=$('cuentaCorreo'); if(cc) cc.textContent = SRV.correo; var cu=$('cUsuario'); if(cu) cu.value = SRV.correo;
 }
 
 /* ---- entrar y salir ---- */
@@ -3723,7 +3828,8 @@ function mostrarLogin(msg){
   $('login').classList.add('on');
   $('loginError').textContent = msg || '';
   $('loginError').hidden = !msg;
-  setTimeout(function(){ try{ $('lCorreo').focus(); }catch(e){} }, 50);
+  try{ var c=localStorage.getItem('pp_correo'); if(c && !$('lCorreo').value) $('lCorreo').value=c; $('lRecordar').checked = recordarSesion(); }catch(e){}
+  setTimeout(function(){ try{ ($('lCorreo').value ? $('lClave') : $('lCorreo')).focus(); }catch(e){} }, 50);
 }
 async function entrar(ev){
   ev.preventDefault();
@@ -3731,6 +3837,8 @@ async function entrar(ev){
   if(!correo || !clave){ mostrarLogin('Escribe tu correo y tu contraseña.'); return; }
   b.disabled=true; b.textContent='Entrando…';
   try{
+    var rec=$('lRecordar').checked;
+    try{ localStorage.setItem('pp_recordar', rec?'1':'0'); if(rec) localStorage.setItem('pp_correo', correo); else localStorage.removeItem('pp_correo'); }catch(e){}
     var r = await sb.auth.signInWithPassword({ email:correo, password:clave });
     if(r.error) throw r.error;
     $('lClave').value='';
@@ -3865,6 +3973,165 @@ async function srvGuardar(){
   }
 }
 
+/* ---- mi cuenta: cambiar contraseña ---- */
+async function cambiarClave(ev){
+  ev.preventDefault();
+  var c1=$('cClave1').value, c2=$('cClave2').value, msg=$('cMsg'), b=$('cBoton');
+  function decir(t, cls){ msg.className='aviso '+cls; msg.textContent=t; msg.hidden=false; }
+  if(c1.length<12){ decir('La contraseña nueva necesita al menos 12 caracteres.','ambar'); return; }
+  if(c1!==c2){ decir('Las dos contraseñas no coinciden.','ambar'); return; }
+  b.disabled=true; b.textContent='Cambiando…';
+  try{
+    var r=await sb.auth.updateUser({password:c1});
+    if(r.error) throw r.error;
+    $('cClave1').value=''; $('cClave2').value='';
+    decir('Listo: tu contraseña cambió. La próxima vez que entres, usa la nueva.','verde');
+  }catch(e){
+    var m=e.message||String(e);
+    if(/reauth|nonce/i.test(m)) m='Supabase pide confirmar tu identidad para cambiarla. Cierra sesión, vuelve a entrar y repite el cambio.';
+    else if(/same|different/i.test(m)) m='La contraseña nueva tiene que ser distinta de la actual.';
+    else if(/weak|pwned|leaked|compromised/i.test(m)) m='Esa contraseña es débil o aparece en filtraciones conocidas. Elige otra.';
+    else if(sinSesion(e)) m='Tu sesión venció. Vuelve a entrar y repite el cambio.';
+    decir(m,'rojo');
+  }finally{ b.disabled=false; b.textContent='Cambiar contraseña'; }
+}
+
+/* ---- vista: automática, teléfono o computadora (se recuerda en este aparato) ---- */
+var MODO = (function(){ try{ return localStorage.getItem('pp_vista')||'auto'; }catch(e){ return 'auto'; } })();
+var mqTel = window.matchMedia('(max-width:860px)');
+var ANCHO_PANTALLA = Math.min(screen.width||9999, screen.height||9999);
+function aplicarVista(){
+  var vp=$('vp');
+  if(MODO==='pc') vp.setAttribute('content','width=1280');
+  else vp.setAttribute('content','width=device-width, initial-scale=1, viewport-fit=cover');
+  var pantallaChica = ANCHO_PANTALLA<=860;
+  var tel = MODO==='tel' || (MODO==='auto' && mqTel.matches);
+  document.documentElement.classList.toggle('tel', tel);
+  document.documentElement.classList.toggle('forzado', MODO==='tel' && !pantallaChica && !mqTel.matches);
+  var et={auto:'Automática', tel:'Teléfono', pc:'Computadora'};
+  var corto={auto:'Auto', tel:'Teléfono', pc:'Compu'};
+  document.querySelectorAll('[data-vistasel]').forEach(function(c){
+    var nom = c.closest('.railpie') ? corto : et;
+    c.innerHTML=['auto','tel','pc'].map(function(m){ return '<button type="button" class="'+(m===MODO?'on':'')+'" onclick="ponerVista(\''+m+'\')">'+nom[m]+'</button>'; }).join('');
+  });
+}
+function ponerVista(m){ MODO=m; try{ localStorage.setItem('pp_vista', m); }catch(e){} aplicarVista(); window.scrollTo(0,0); }
+if(mqTel.addEventListener) mqTel.addEventListener('change', function(){ if(MODO==='auto') aplicarVista(); });
+function marcarBarra(g){
+  var princ={dashboard:1, calculadora:1, cartera:1, movimientos:1};
+  document.querySelectorAll('#barraTel button').forEach(function(b){ b.classList.toggle('on', b.dataset.b===g || (b.dataset.b==='mas' && !princ[g])); });
+}
+function abrirMas(){ $('masTel').classList.add('on'); }
+function cerrarMas(){ $('masTel').classList.remove('on'); }
+
+/* =================== CALCULADORA (no guarda nada) ===================
+   Plano: la cuota es fija y el interés se reparte igual en cada cuota (como tus créditos con pagaré).
+   Sobre saldo: sistema francés, el interés de cada mes es sobre el capital que queda (como Stallion).
+   Lo que se escribe aquí vive solo en pantalla: no va a la base ni al aparato. */
+var CALC={ultimo:'plano'};
+function kv(id){ var v=parseFloat($(id).value); return isNaN(v)?null:v; }
+function calcDesde(campo){ CALC.ultimo=campo; calcPintar(); }
+function calcLimpiar(){ ['k_cap','k_plano','k_anual','k_cuota'].forEach(function(k){ $(k).value=''; }); $('k_n').value=12; $('k_tipo').value='plano'; $('k_ini').value=''; $('k_pp').value=''; CALC.ultimo='plano'; calcPintar(); }
+function calcPlazo(n){ $('k_n').value=n; calcPintar(); }
+function calcFilas(cap, n, cuota, tipo, i, pp){
+  var filas=[], C=cap, acc=0;
+  if(tipo==='saldo'){
+    for(var k=1;k<=n;k++){
+      var it=r2(C*i), cp = k<n ? r2(Math.min(C, cuota-it)) : r2(C);
+      C=r2(C-cp); filas.push({n:k, vence:pp?sumarMeses(pp,k-1):'', monto:r2(cp+it), capital:cp, interes:it, saldo:Math.max(0,C)});
+    }
+  } else {
+    var total=r2(cuota*n), interes=r2(total-cap), capB=r2(cap/n), intB=r2(interes/n), aC=0, aI=0;
+    for(var k2=1;k2<=n;k2++){
+      var medio=k2<n, cp2=medio?capB:r2(cap-aC), it2=medio?intB:r2(interes-aI), m=medio?cuota:r2(total-acc);
+      if(medio && Math.abs(r2(cp2+it2)-m)>0.004) it2=r2(m-cp2);
+      aC=r2(aC+cp2); aI=r2(aI+it2); acc=r2(acc+m); C=r2(C-cp2);
+      filas.push({n:k2, vence:pp?sumarMeses(pp,k2-1):'', monto:m, capital:cp2, interes:it2, saldo:Math.max(0,C)});
+    }
+  }
+  return filas;
+}
+function calcPintar(){
+  if(!$('k_cap')) return;
+  var hoy=hoyISO();
+  if(!$('k_ini').value) $('k_ini').value=hoy;
+  if(!$('k_pp').value) $('k_pp').value=sumarMeses($('k_ini').value,1);
+  var cap=kv('k_cap'), n=parseInt($('k_n').value,10), tipo=$('k_tipo').value, ini=$('k_ini').value, pp=$('k_pp').value;
+  $('k_chips').innerHTML=[3,6,9,12,18,24,36].map(function(x){ return '<button type="button" class="'+(x===n?'on':'')+'" onclick="calcPlazo('+x+')">'+x+'</button>'; }).join('');
+  var res=$('k_res'), plan=$('k_planCaja'), mini=$('k_mini');
+  mini.classList.remove('con');
+  if(!(cap>0) || !(n>=1 && n<=120)){
+    res.innerHTML='<div class="vacio" style="padding:22px 6px"><p>Pon cuánto prestarías, el plazo y una de las tres: interés plano, interés anual o la cuota.</p></div>';
+    plan.hidden=true; return;
+  }
+  var cuota=null, anual=null, plano=null;
+  if(CALC.ultimo==='cuota'){ cuota=kv('k_cuota'); }
+  else if(CALC.ultimo==='anual'){ anual=kv('k_anual'); if(anual!=null) cuota=cuotaDeAnual(cap, anual/100, n); }
+  else { plano=kv('k_plano'); if(plano!=null) cuota=r2(cap*(1+plano/100)/n); }
+  if(!(cuota>0)){
+    res.innerHTML='<div class="vacio" style="padding:22px 6px"><p>Falta el interés: pon el plano, el anual o la cuota que quieres cobrar.</p></div>';
+    plan.hidden=true;
+    if(CALC.ultimo!=='cuota') $('k_cuota').value=''; if(CALC.ultimo!=='anual') $('k_anual').value=''; if(CALC.ultimo!=='plano') $('k_plano').value='';
+    return;
+  }
+  if(r2(cuota*n) < cap-0.004){
+    res.innerHTML='<div class="aviso rojo" style="margin:0">Con una cuota de '+M(cuota)+' las '+n+' cuotas no devuelven los '+M(cap)+'. La cuota mínima a '+n+' meses es <b>'+M(Math.ceil(cap/n*100)/100)+'</b>.</div>';
+    plan.hidden=true; return;
+  }
+  var a=anualDeCuota(cap, cuota, n); if(a==null) a=0;
+  var i = tipo==='saldo' ? (CALC.ultimo==='anual' && anual!=null ? anual/100/12 : a/12) : 0;
+  var filas=calcFilas(cap, n, cuota, tipo, i, pp);
+  var total=r2(filas.reduce(function(s,f){ return s+f.monto; },0)), ganancia=r2(total-cap);
+  var planoReal = cap>0 ? ganancia/cap : 0;
+  if(CALC.ultimo!=='cuota') $('k_cuota').value=cuota.toFixed(2);
+  if(CALC.ultimo!=='anual') $('k_anual').value=(a*100).toFixed(2);
+  if(CALC.ultimo!=='plano') $('k_plano').value=(planoReal*100).toFixed(2);
+  var ultima=filas[filas.length-1].vence, B=bolsa(ini), alcanza=B.saldo+0.004>=cap;
+  var cuotaPrimera=filas[0].monto;
+  res.innerHTML=
+    '<div class="et" style="font-size:12.5px;color:var(--suave)">Cuota mensual</div>'+
+    '<div class="grande">'+M(cuotaPrimera)+'</div>'+
+    '<div class="sub2">'+n+' cuota'+(n===1?'':'s')+(pp?' · del '+F(pp)+' al '+F(ultima):'')+(tipo==='saldo'?' · sobre saldo':' · plano')+'</div>'+
+    '<div class="datosCalc">'+
+      '<div><div class="et">Te devuelve en total</div><div class="v">'+M(total)+'</div></div>'+
+      '<div><div class="et">Ganas de intereses</div><div class="v" style="color:var(--verde)">'+M(ganancia)+'</div></div>'+
+      '<div><div class="et">Interés plano total</div><div class="v">'+P(planoReal)+'</div></div>'+
+      '<div><div class="et">Interés anual</div><div class="v">'+P2(a)+'</div></div>'+
+    '</div>'+
+    '<div class="aviso '+(alcanza?'verde':'ambar')+'" style="margin:0 0 12px">'+(alcanza
+      ? '<b>Sale de tu bolsa:</b> al '+F(ini)+' tienes '+M(B.saldo)+' cobrados; alcanza y te quedan '+M(r2(B.saldo-cap))+'.'
+      : '<b>Sería capital nuevo:</b> al '+F(ini)+' tu bolsa tiene '+M(B.saldo)+' y no alcanza para darlo completo.')+'</div>'+
+    '<div class="acciones">'+
+      '<button class="btn pri" onclick="calcCopiar()">Copiar para mandarlo</button>'+
+      '<button class="btn" onclick="calcACredito()">Crear el crédito con estos datos</button>'+
+    '</div>'+
+    '<p class="calcNota">Nada de esto se guarda. '+(tipo==='saldo'?'Sobre saldo: si adelanta, abona a capital y paga menos intereses; para cancelar paga el capital pendiente.':'Plano: adelantar no le rebaja intereses.')+'</p>';
+  CALC.res={cap:cap, n:n, cuota:cuotaPrimera, total:total, pp:pp, ultima:ultima, tipo:tipo, anual:a, ini:ini};
+  $('k_planSub').textContent = n+' cuotas · '+M(total);
+  $('k_plan').innerHTML=filas.map(function(f){
+    return '<tr><td class="c">'+f.n+'</td><td>'+(f.vence?F(f.vence):'—')+'</td><td class="d num">'+M(f.monto)+'</td><td class="d num">'+M(f.capital)+'</td><td class="d num">'+M(f.interes)+'</td><td class="d num">'+M(f.saldo)+'</td></tr>';
+  }).join('');
+  $('k_planPie').innerHTML='<tr><td colspan="2">Total</td><td class="d num">'+M(total)+'</td><td class="d num">'+M(cap)+'</td><td class="d num">'+M(ganancia)+'</td><td></td></tr>';
+  plan.hidden=false;
+  mini.innerHTML='<div><b>'+M(cuotaPrimera)+'</b> <span>al mes · '+n+' cuotas · total '+M(total)+'</span></div><button type="button" onclick="document.getElementById(\'k_res\').scrollIntoView({behavior:\'smooth\',block:\'center\'})">Ver</button>';
+  mini.classList.add('con');
+}
+function calcCopiar(){
+  var r=CALC.res; if(!r) return;
+  var t='Préstamo de '+M(r.cap)+' a '+r.n+' cuota'+(r.n===1?'':'s')+' mensual'+(r.n===1?'':'es')+' de '+M(r.cuota)+'.'+
+    (r.pp?' Primera cuota el '+F(r.pp)+' y última el '+F(r.ultima)+'.':'')+' Total a pagar: '+M(r.total)+'.';
+  var ok=function(){ nota('Copiado: pégalo en el chat'); }, mal=function(){
+    abrirModal('Copia este texto','<textarea style="width:100%;min-height:110px" readonly>'+esc(t)+'</textarea>','<button class="btn pri" onclick="cerrarModal()">Listo</button>'); };
+  try{ navigator.clipboard.writeText(t).then(ok, mal); }catch(e){ mal(); }
+}
+function calcACredito(){
+  var r=CALC.res; if(!r) return;
+  abrirPrestamo(null, {capital:r.cap, fechaInicio:r.ini});
+  $('f_cuotas').value=r.n; $('f_tipo').value=r.tipo; $('f_primero').value=r.pp;
+  if(r.tipo==='saldo'){ $('f_anual').value=r2(r.anual*100); desdeAnual(); }
+  else { $('f_cuota').value=r.cuota; desdeCuota(); }
+}
+
 /* ---- respaldo completo en JSON: bajar y subir ---- */
 function descargarRespaldo(){
   bajarBlob('prestamos_db_'+hoyISO()+'.json', new Blob([srvContenido()], {type:'application/json'}));
@@ -3893,6 +4160,7 @@ function procesarJson(f){
 }
 function aplicarJson(){
   if(!pendienteJson) return;
+  if(D.prestamos.length){ pendienteJson=null; cerrarModal(); nota('Tu base ya tiene datos: no se reemplaza'); return; }
   D=dDesdeJson(pendienteJson); pendienteJson=null;
   asegurarGastos(); marcarSobreSaldo();
   cerrarModal(); recalcular(); ir('dashboard'); nota(D.prestamos.length+' créditos cargados del respaldo');
@@ -5192,16 +5460,11 @@ function pintarCobrosMes(){
 
 /* =================== ARRANQUE =================== */
 (function(){
-  var zona=$('soltar');
-  ['dragenter','dragover'].forEach(function(ev){ zona.addEventListener(ev,function(e){ e.preventDefault(); zona.classList.add('encima'); }); });
-  ['dragleave','drop'].forEach(function(ev){ zona.addEventListener(ev,function(e){ e.preventDefault(); zona.classList.remove('encima'); }); });
-  zona.addEventListener('drop',function(e){ if(e.dataTransfer.files&&e.dataTransfer.files[0]) procesarArchivo(e.dataTransfer.files[0]); });
-  document.addEventListener('dragover',function(e){ e.preventDefault(); });
-  document.addEventListener('drop',function(e){ e.preventDefault(); });
   document.addEventListener('keydown',function(e){
     if((e.ctrlKey||e.metaKey)&&e.key==='s'){ e.preventDefault(); srvGuardar(); }
   });
 })();
+aplicarVista();
 ponerPestanas();
 recalcular();
 ir('dashboard');
